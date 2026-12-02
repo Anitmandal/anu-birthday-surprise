@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff0f3">
+  <title>For Anu — A Birthday Surprise ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="ambient-glow"></div>
+  <div id="petalLayer" class="petal-layer"></div>
+
+  <!-- SECRET INVITATION -->
+  <section id="invitationScreen" class="screen invitation-screen">
+    <div class="invitation-card">
+      <div class="top-flower">✿</div>
+      <p class="eyebrow">A LITTLE SOMETHING JUST FOR YOU</p>
+      <h1>Someone special<br>has a surprise...</h1>
+      <p class="invitation-subtitle">A little world of memories, love and happiness is waiting for you.</p>
+
+      <div class="envelope" aria-hidden="true">
+        <div class="envelope-back"></div>
+        <div class="envelope-letter">For Anu ♡</div>
+        <div class="envelope-flap"></div>
+        <div class="envelope-front"></div>
+        <div class="envelope-heart">♥</div>
+      </div>
+
+      <button id="openInvitationButton" class="primary-button">
+        OPEN YOUR SURPRISE <span>♡</span>
+      </button>
+      <p class="tiny-note">Made with love, just for you.</p>
+    </div>
+  </section>
+
+  <!-- COUNTDOWN -->
+  <section id="countdownScreen" class="screen countdown-screen" hidden>
+    <div class="content-card">
+      <p class="eyebrow">THE SPECIAL DAY IS APPROACHING</p>
+      <div class="tiny-flower">✿</div>
+      <h1>For our dearest <span class="script-word">Anu</span></h1>
+      <p class="section-subtitle">A day as beautiful and special as you.</p>
+
+      <div class="countdown-grid">
+        <div class="count-box">
+          <strong id="days">00</strong>
+          <span>DAYS</span>
+        </div>
+        <div class="count-box">
+          <strong id="hours">00</strong>
+          <span>HOURS</span>
+        </div>
+        <div class="count-box">
+          <strong id="minutes">00</strong>
+          <span>MINUTES</span>
+        </div>
+        <div class="count-box">
+          <strong id="seconds">00</strong>
+          <span>SECONDS</span>
+        </div>
+      </div>
+
+      <p class="birthday-date">15 DECEMBER 2026</p>
+      <p id="countdownMessage" class="countdown-message">Until a day filled with smiles, love and beautiful memories.</p>
+
+      <button id="startCelebrationButton" class="primary-button" hidden>
+        LET THE SURPRISE BEGIN ✨
+      </button>
+      <p id="previewHint" class="tiny-note" hidden>Preview mode is active. You can experience the whole surprise now.</p>
+    </div>
+  </section>
+
+  <!-- CINEMATIC COUNTDOWN -->
+  <section id="countdownOverlay" class="countdown-overlay" hidden>
+    <div id="countdownNumber" class="countdown-number">3</div>
+    <p class="countdown-caption">GET READY, ANU...</p>
+  </section>
+
+  <!-- BIRTHDAY CELEBRATION -->
+  <section id="celebrationScreen" class="screen celebration-screen" hidden>
+    <div class="celebration-stars">✦　✧　✦　✧　✦</div>
+    <p class="eyebrow light-eyebrow">TODAY IS ALL ABOUT YOU</p>
+    <div class="hero-flower">🌸</div>
+    <h1 class="birthday-title">Happy Birthday<br><span>Anu!</span></h1>
+    <p class="hero-message">To the sister my heart found, and my life is lucky to have.</p>
+    <div class="hero-divider"><span>♡</span></div>
+    <p class="hero-small">May your world always be full of love, laughter and dreams coming true.</p>
+    <button id="memoriesButton" class="light-button">LET'S RELIVE OUR MEMORIES →</button>
+  </section>
+
+  <!-- MEMORY LANE -->
+  <section id="memoryScreen" class="screen memory-screen" hidden>
+    <div class="page-heading">
+      <p class="eyebrow">A COLLECTION OF LITTLE MOMENTS</p>
+      <h1>Our Memory Lane</h1>
+      <p class="section-subtitle">Some moments become memories. Some people become family.</p>
+      <div class="heading-flower">✿</div>
+    </div>
+
+    <div class="memory-intro">
+      <p>Every picture has a story. Every moment has a feeling. And every memory here is a little reminder of how special you are to me.</p>
+    </div>
+
+    <div class="photo-grid">
+      <figure class="photo-card photo-tall">
+        <img src="images/1.jpeg" alt="A special memory" loading="lazy">
+        <figcaption>A moment to remember ♡</figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="images/3.jpeg" alt="A special memory" loading="lazy">
+        <figcaption>Little memories, big smiles</figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="images/4.jpeg" alt="A special memory" loading="lazy">
+        <figcaption>Always worth remembering</figcaption>
+      </figure>
+      <figure class="photo-card photo-wide">
+        <img src="images/5.webp" alt="A special memory" loading="lazy">
+        <figcaption>One for the memory book</figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="images/6.jpeg" alt="A special memory" loading="lazy">
+        <figcaption>Our little world</figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="images/7.jpeg" alt="A special memory" loading="lazy">
+        <figcaption>Moments that matter</figcaption>
+      </figure>
+      <figure class="photo-card photo-wide">
+        <img src="images/8.jpeg" alt="A special memory" loading="lazy">
+        <figcaption>Another beautiful memory ♡</figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="images/10.jpeg" alt="A special memory" loading="lazy">
+        <figcaption>Forever in my heart</figcaption>
+      </figure>
+      <figure class="photo-card">
+        <img src="images/11.jpeg" alt="A special memory" loading="lazy">
+        <figcaption>More memories to come</figcaption>
+      </figure>
+    </div>
+
+    <div class="video-section">
+      <p class="eyebrow">A MOMENT IN MOTION</p>
+      <h2>Some memories deserve to be watched again.</h2>
+      <video class="memory-video" controls playsinline preload="metadata">
+        <source src="videos/video.mp4" type="video/mp4">
+        Your browser does not support this video.
+      </video>
+    </div>
+
+    <div class="park-memory">
+      <div class="park-icon">🌷</div>
+      <p class="eyebrow">ONE MOMENT I WILL ALWAYS REMEMBER</p>
+      <h2>6:00 PM — Madan Bhandari Park</h2>
+      <p class="park-quote">"You gave me hope when I had almost lost mine."</p>
+      <p class="park-small">Some moments stay with us, not because of where we were, but because of who stood beside us.</p>
+    </div>
+
+    <button id="letterButton" class="primary-button">A LETTER FROM MY HEART →</button>
+  </section>
+
+  <!-- DREAM SECTION + LETTER -->
+  <section id="letterScreen" class="screen letter-screen" hidden>
+    <div class="page-heading">
+      <p class="eyebrow">SOME WORDS FROM MY HEART</p>
+      <div class="letter-decoration">💌</div>
+      <h1>A Promise, A Rakhi,<br>A Bond Forever</h1>
+      <p class="section-subtitle">For the sister I found in this journey called life.</p>
+    </div>
+
+    <div class="dream-card">
+      <div class="dream-icon">🏛️</div>
+      <p class="eyebrow">A DREAM I HOPE YOU ACHIEVE</p>
+      <h2>To my future architect, Anu</h2>
+      <p>You dream of becoming an architect. I hope you build not only beautiful spaces, but a beautiful life filled with courage, confidence and happiness. Keep believing in yourself. Your dreams deserve to become real.</p>
+      <span class="dream-signoff">I'll always be cheering for you. ♡</span>
+    </div>
+
+    <article class="letter-paper">
+      <div class="paper-top">♡ &nbsp; A LETTER FOR ANU &nbsp; ♡</div>
+      <p class="letter-greeting">My dearest <span class="rose">Anu</span>, ❤️</p>
+
+      <p>Happy Birthday to the <span class="rose">best sister in the world</span>, Anu! 🎂💝✨</p>
+
+      <p>When I first started college, I met so many new people, but the moment I saw you in class, something inside my heart told me you were <span class="gold">meant to be my sister</span>. 🌸 As the days went by, we grew closer, and my <span class="rose">care, love, and respect</span> for you only grew deeper. The day you tied a rakhi on my wrist, <span class="lavender">our bond became unbreakable</span>—to me, you are no different from my own blood. 🧵❤️</p>
+
+      <p>Thank you from the bottom of my heart for holding my hand through my <span class="lavender">darkest days</span>, Anu. 🤝 When I went through my breakup and felt completely broken, you were the one who <span class="gold">stood by me, gave me hope</span>, and pulled me back up. In a world where people often only think of themselves, your <span class="rose">selfless love and support</span> meant everything to me. I may have lost a relationship, but I gained a <span class="deep-rose">sister for life</span>. 🥹💖</p>
+
+      <p>Never forget how <span class="gold">truly strong you are</span>. 💪✨ Even on the days you feel down or overwhelmed, you have an incredible strength to handle anything life throws at you—more than anyone else I know.</p>
+
+      <p>Today, tomorrow, and for the rest of your life, whenever you face a problem, feel low, or just need someone in your corner, never forget that you have a <span class="deep-rose">brother standing right beside you</span>. 🛡️ I promise to always <span class="rose">care for you, tease you, protect you</span>, and guide you just like your own blood brother—and like a <span class="gold">second father</span>. 🫂❤️</p>
+
+      <p class="letter-closing">With endless love, always and forever,</p>
+      <p class="letter-signature">Your brother ❤️</p>
+    </article>
+
+    <div class="letter-final-quote">
+      "Some bonds aren't created by birth. Some are created by <span class="gold">love, trust and a promise</span> to stay forever."
+    </div>
+
+    <button id="finalSurpriseButton" class="primary-button">ONE LAST SURPRISE ♡</button>
+  </section>
+
+  <!-- FINAL CAKE SURPRISE -->
+  <section id="cakeScreen" class="screen cake-screen" hidden>
+    <div class="cake-background-hearts">♡　✧　♡　✧　♡</div>
+    <p class="eyebrow">ONE LAST THING, ANU...</p>
+    <h1>Make a wish!</h1>
+    <p class="cake-subtitle">A little cake, a lot of love, and a wish for your beautiful future.</p>
+
+    <div class="cake-scene">
+      <div class="cake-sparkle sparkle-one">✦</div>
+      <div class="cake-sparkle sparkle-two">✧</div>
+      <div class="candles">
+        <div class="candle"><span class="flame"></span></div>
+        <div class="candle"><span class="flame"></span></div>
+        <div class="candle"><span class="flame"></span></div>
+      </div>
+      <div class="cake-top"></div>
+      <div class="cake-middle"></div>
+      <div class="cake-bottom"></div>
+      <div class="cake-plate"></div>
+    </div>
+
+    <button id="blowCandlesButton" class="primary-button">MAKE A WISH & BLOW CANDLES ✨</button>
+
+    <div id="finalMessage" class="final-message" hidden>
+      <div class="final-heart">💗</div>
+      <h2>Happy Birthday, Anu!</h2>
+      <p>May every dream you hold close find its way into your life. May you always have reasons to smile, strength to keep going, and people who love you beside you.</p>
+      <p class="final-family-line">You didn't just become my sister, Anu. You became family by heart.</p>
+      <p class="final-signature">Always your brother. ❤️</p>
+      <div class="final-sparkles">✧ ✦ ✧ ✦ ✧</div>
+    </div>
+
+    <button id="replayButton" class="text-button" hidden>WATCH THE SURPRISE AGAIN ↻</button>
+  </section>
+
+  <footer class="site-footer">
+    <span>Made with love ♡</span>
+    <span>For Anu, always.</span>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
